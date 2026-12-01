@@ -1,1 +1,1 @@
-Solana settles in 400 milliseconds — by the time other chains confirm your coffee, you have already paid, tipped, and left.
+On Solana, sending money across the world costs less than a cent and lands before your coffee cools.
